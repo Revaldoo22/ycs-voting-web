@@ -15,7 +15,6 @@ import {
 import { Navbar } from "@/components/navbar";
 import { HeroVideo } from "@/components/hero-video";
 import { ParticipantGrid } from "@/components/participant-grid";
-import { SeasonEndedPopup } from "@/components/season-ended-popup";
 import { RegisterBar } from "@/components/register-bar";
 import { ClaimCouponDialog } from "@/components/claim-coupon-dialog";
 import { MaintenanceOverlay } from "@/components/maintenance-overlay";
@@ -136,7 +135,6 @@ export function HomeBody() {
     <div className="min-h-screen">
       <MaintenanceOverlay />
       <EventClosedOverlay />
-      <SeasonEndedPopup />
       <RegisterBar />
       <Navbar />
 

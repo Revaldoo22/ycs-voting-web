@@ -337,15 +337,13 @@ const id = {
     emptyTitle: "Belum ada Golden Buzzer",
     emptyDescription: "Nantikan pengumuman dari panitia.",
   },
-  seasonEndedPopup: {
-    badge: "Season 2026 selesai",
-    script: "Sampai jumpa!",
-    title: "Event season ini sudah berakhir",
-    body: "Terima kasih sudah ikut meramaikan YCS 2026. Tunggu season berikutnya, ya!",
-    followHint: "Biar tidak ketinggalan kabar season berikutnya, pantau terus situs resmi YCS.",
-    cta: "Pantau ycs.topstar.id",
-    later: "Nanti saja",
-    close: "Tutup",
+  registrationClosed: {
+    badge: "Pendaftaran ditutup",
+    script: "Pantau terus!",
+    title: "Pendaftaran YCS 2026 sudah ditutup",
+    body: "Terima kasih atas antusiasmenya! Pendaftaran memang sudah ditutup, tapi acara YCS 2026 tetap berjalan.",
+    followHint: "Ikuti keseruan kegiatan para peserta di Bali lewat situs resmi YCS.",
+    cta: "Cek kegiatan di Bali",
   },
   gelombang: {
     schools: "sekolah",

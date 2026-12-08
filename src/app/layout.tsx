@@ -5,6 +5,7 @@ import "./globals.css";
 import NextTopLoader from "nextjs-toploader";
 import { Providers } from "@/components/providers";
 import { HelpFab } from "@/components/help-fab";
+import { RegistrationClosedOverlay } from "@/components/registration-closed-overlay";
 import { env } from "@/lib/env";
 
 // Google Analytics 4, bisa di-override / dimatikan lewat env.
@@ -79,7 +80,11 @@ export default function RootLayout({
           showSpinner={false}
           shadow="0 0 10px hsl(24 95% 53% / 0.6)"
         />
-        <Providers>{children}</Providers>
+        <Providers>
+          {children}
+          {/* Pendaftaran ditutup: menutup seluruh situs kecuali admin dan login. */}
+          <RegistrationClosedOverlay />
+        </Providers>
         {/* Tombol bantuan WhatsApp melayang, tampil di semua halaman voter. */}
         <HelpFab />
         {GA_ID && (

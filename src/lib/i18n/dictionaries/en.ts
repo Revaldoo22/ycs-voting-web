@@ -339,15 +339,13 @@ const en: Dictionary = {
     emptyTitle: "No Golden Buzzer yet",
     emptyDescription: "Stay tuned for the committee's announcement.",
   },
-  seasonEndedPopup: {
-    badge: "Season 2026 is over",
-    script: "See you!",
-    title: "This season's event has ended",
-    body: "Thanks for being part of YCS 2026. Stay tuned for the next season!",
-    followHint: "So you don't miss the next season, keep an eye on the official YCS site.",
-    cta: "Visit ycs.topstar.id",
-    later: "Maybe later",
-    close: "Close",
+  registrationClosed: {
+    badge: "Registration closed",
+    script: "Stay tuned!",
+    title: "YCS 2026 registration is closed",
+    body: "Thanks for your enthusiasm! Registration has closed, but the YCS 2026 event is still going on.",
+    followHint: "Follow the participants' activities in Bali on the official YCS site.",
+    cta: "See the activities in Bali",
   },
   gelombang: {
     schools: "schools",
