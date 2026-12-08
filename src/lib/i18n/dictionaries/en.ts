@@ -339,9 +339,14 @@ const en: Dictionary = {
     emptyTitle: "No Golden Buzzer yet",
     emptyDescription: "Stay tuned for the committee's announcement.",
   },
-  joinPopup: {
-    title: "Join YCS 2026",
-    imageAlt: "Youth Character Summit 2026 registration banner",
+  seasonEndedPopup: {
+    badge: "Season 2026 is over",
+    script: "See you!",
+    title: "This season's event has ended",
+    body: "Thanks for being part of YCS 2026. Stay tuned for the next season!",
+    followHint: "So you don't miss the next season, keep an eye on the official YCS site.",
+    cta: "Visit ycs.topstar.id",
+    later: "Maybe later",
     close: "Close",
   },
   gelombang: {

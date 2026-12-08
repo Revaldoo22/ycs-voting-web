@@ -337,9 +337,14 @@ const id = {
     emptyTitle: "Belum ada Golden Buzzer",
     emptyDescription: "Nantikan pengumuman dari panitia.",
   },
-  joinPopup: {
-    title: "Ayo jadi peserta YCS 2026",
-    imageAlt: "Banner pendaftaran Youth Character Summit 2026",
+  seasonEndedPopup: {
+    badge: "Season 2026 selesai",
+    script: "Sampai jumpa!",
+    title: "Event season ini sudah berakhir",
+    body: "Terima kasih sudah ikut meramaikan YCS 2026. Tunggu season berikutnya, ya!",
+    followHint: "Biar tidak ketinggalan kabar season berikutnya, pantau terus situs resmi YCS.",
+    cta: "Pantau ycs.topstar.id",
+    later: "Nanti saja",
     close: "Tutup",
   },
   gelombang: {

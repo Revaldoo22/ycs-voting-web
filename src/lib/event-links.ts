@@ -7,3 +7,9 @@
  * kalau URL event berubah, tidak ada yang tertinggal.
  */
 export const REGISTER_URL = "https://events.stekom.ac.id/ycs2026";
+
+/**
+ * Situs utama YCS. Dipakai pop up akhir season sebagai tempat pengunjung
+ * memantau kabar season berikutnya.
+ */
+export const EVENT_SITE_URL = "https://ycs.topstar.id/";
