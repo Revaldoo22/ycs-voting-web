@@ -4,9 +4,10 @@ import * as React from "react";
 import Image from "next/image";
 import localFont from "next/font/local";
 import { usePathname } from "next/navigation";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Gift } from "lucide-react";
 import { useTranslation } from "@/lib/i18n";
 import { EVENT_SITE_URL } from "@/lib/event-links";
+import { isClosedPath } from "@/lib/site-closed";
 
 /**
  * Huruf tulisan tangan khas situs ycs.topstar.id. Disimpan lokal, bukan
@@ -20,14 +21,8 @@ const caveat = localFont({
 });
 
 /**
- * Halaman yang tetap bisa dibuka. Admin masih perlu masuk untuk mengelola
- * data, dan middleware mengarahkan admin yang belum login ke `/login`.
- */
-const ALLOWED_PREFIXES = ["/admin", "/login"];
-
-/**
- * Penutup seluruh situs: pendaftaran YCS 2026 sudah ditutup, sementara
- * acaranya tetap berjalan di Bali. Pengunjung diarahkan ke ycs.topstar.id
+ * Penutup seluruh situs: sesi pendaftaran dan voting YCS 2026 sudah
+ * ditutup, sementara acaranya tetap berjalan di Bali. Pengunjung diarahkan ke ycs.topstar.id
  * untuk mengikuti kegiatannya.
  *
  * Sengaja tidak bisa ditutup (tanpa tombol, Esc, atau klik latar), dan
@@ -40,9 +35,7 @@ const ALLOWED_PREFIXES = ["/admin", "/login"];
 export function RegistrationClosedOverlay() {
   const pathname = usePathname() ?? "/";
   const t = useTranslation("registrationClosed");
-  const blocked = !ALLOWED_PREFIXES.some(
-    (p) => pathname === p || pathname.startsWith(`${p}/`),
-  );
+  const blocked = isClosedPath(pathname);
 
   // Kunci gulir halaman di belakang selama overlay tampil.
   React.useEffect(() => {
@@ -133,6 +126,19 @@ export function RegistrationClosedOverlay() {
             >
               <p>{t.body}</p>
               <p>{t.followHint}</p>
+            </div>
+
+            {/* Ajakan hadiah, warna sun seperti kartu promo situs YCS */}
+            <div className="mt-4 flex items-start gap-3 rounded-[14px] bg-[#FFF3CC] p-3.5">
+              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[10px] bg-[#FFC93C] text-[#0A2463]">
+                <Gift className="h-5 w-5" />
+              </span>
+              <p className="text-sm font-semibold leading-5 text-[#0F1B3D]">
+                <span className="block font-extrabold text-[#0A2463]">
+                  {t.prizeTitle}
+                </span>
+                {t.prizeBody}
+              </p>
             </div>
 
             <a

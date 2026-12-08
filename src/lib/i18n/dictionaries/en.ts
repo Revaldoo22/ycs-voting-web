@@ -340,12 +340,14 @@ const en: Dictionary = {
     emptyDescription: "Stay tuned for the committee's announcement.",
   },
   registrationClosed: {
-    badge: "Registration closed",
+    badge: "Registration & voting closed",
     script: "Stay tuned!",
-    title: "YCS 2026 registration is closed",
-    body: "Thanks for your enthusiasm! Registration has closed, but the YCS 2026 event is still going on.",
+    title: "YCS 2026 registration and voting are closed",
+    body: "Thanks for your enthusiasm! Registration and voting have ended, but the YCS 2026 event is still going on.",
     followHint: "Follow the participants' activities in Bali on the official YCS site.",
-    cta: "See the activities in Bali",
+    prizeTitle: "Exciting prizes await you!",
+    prizeBody: "Win a variety of exciting prizes just by following the event.",
+    cta: "Follow the event, win prizes",
   },
   gelombang: {
     schools: "schools",

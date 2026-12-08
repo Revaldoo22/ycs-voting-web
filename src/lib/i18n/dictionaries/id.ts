@@ -338,12 +338,14 @@ const id = {
     emptyDescription: "Nantikan pengumuman dari panitia.",
   },
   registrationClosed: {
-    badge: "Pendaftaran ditutup",
+    badge: "Pendaftaran & voting ditutup",
     script: "Pantau terus!",
-    title: "Pendaftaran YCS 2026 sudah ditutup",
-    body: "Terima kasih atas antusiasmenya! Pendaftaran memang sudah ditutup, tapi acara YCS 2026 tetap berjalan.",
+    title: "Sesi pendaftaran dan voting YCS 2026 sudah ditutup",
+    body: "Terima kasih atas antusiasmenya! Pendaftaran dan voting memang sudah selesai, tapi acara YCS 2026 tetap berjalan.",
     followHint: "Ikuti keseruan kegiatan para peserta di Bali lewat situs resmi YCS.",
-    cta: "Cek kegiatan di Bali",
+    prizeTitle: "Ada hadiah menarik untukmu!",
+    prizeBody: "Dapatkan berbagai hadiah menarik hanya dengan mengikuti jalannya acara.",
+    cta: "Ikuti acaranya, raih hadiahnya",
   },
   gelombang: {
     schools: "sekolah",

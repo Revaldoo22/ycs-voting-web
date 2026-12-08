@@ -14,6 +14,7 @@ import {
 } from "@/components/ui/dialog";
 import { Navbar } from "@/components/navbar";
 import { HeroVideo } from "@/components/hero-video";
+import { SITE_CLOSED } from "@/lib/site-closed";
 import { ParticipantGrid } from "@/components/participant-grid";
 import { RegisterBar } from "@/components/register-bar";
 import { ClaimCouponDialog } from "@/components/claim-coupon-dialog";
@@ -139,7 +140,9 @@ export function HomeBody() {
       <Navbar />
 
       {/* Video pembuka (audio on, volume mengecil saat di-scroll). */}
-      <HeroVideo />
+      {/* Situs ditutup: video tidak dimuat sama sekali, supaya tidak
+          berputar dan bersuara di balik overlay. */}
+      {!SITE_CLOSED && <HeroVideo />}
 
       {/* Hero */}
       <section id="hero" className="relative scroll-mt-16 overflow-hidden border-b">
